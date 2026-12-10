@@ -1,0 +1,1 @@
+# Globle_Annual_sales_analysis_2025
