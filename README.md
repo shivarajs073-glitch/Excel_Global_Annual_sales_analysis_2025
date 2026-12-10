@@ -22,10 +22,10 @@ The business wants to evaluate its 2025 performance and identify which country g
 - **Percentage of Returns**
 
 ## 💡 Key Insights
-- **Top Region/Country:** Africa generated the highest sales.
+- **Top Region/Country:** Africa generated the highest revenue.
 - **Top Product Category:** Bikes accounted for **76%** of total sales (highest-selling product).
 - **Top Customer:** Customer **354** generated the highest sales.
-- **Peak Sales Month:** January recorded the highest monthly sales.
+- **Peak Sales Month:** January recorded the highest sales.
 - **Profitability:** Overall profit margin stands at **22%**.
   
 ![Project Screenshot](https://github.com/shivarajs073-glitch/Globle_Annual_sales_analysis_2025/blob/main/Dashboard.png)
