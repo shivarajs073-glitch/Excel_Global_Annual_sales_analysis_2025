@@ -27,4 +27,5 @@ The business wants to evaluate its 2025 performance and identify which country g
 - **Top Customer:** Customer **354** generated the highest sales.
 - **Peak Sales Month:** January recorded the highest monthly sales.
 - **Profitability:** Overall profit margin stands at **22%**.
-![Project Screenshot](https://github.com/shivarajs073-glitch/GSP-Annual-Sales-Analysis-For-2025/blob/main/GSP%20Dashboard.png)
+- 
+![Project Screenshot](https://github.com/shivarajs073-glitch/Globle_Annual_sales_analysis_2025/blob/main/Dashboard.png)
