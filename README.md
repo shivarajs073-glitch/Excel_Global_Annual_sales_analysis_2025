@@ -19,7 +19,7 @@ The business wants to evaluate its 2025 performance and identify which country g
 - **Total Profit**
 - **Total Units Sold**
 - **Average Revenue**
-- **Percentage (%) of Returns**
+- **Percentage of Returns**
 
 ## 💡 Key Insights
 - **Top Region/Country:** Africa generated the highest sales.
